@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>문제 해결 | ArtG Infinity 튜토리얼 위키</title>
+    <link rel="stylesheet" href="../assets/styles.css">
+  </head>
+  <body>
+    <div class="site-shell">
+      <aside class="sidebar">
+        <a class="brand" href="../index.html"><span class="brand-title">ArtG Infinity</span><span class="brand-subtitle">튜토리얼 위키</span></a>
+        <div class="search-box"><input data-search type="search" placeholder="문서 검색" aria-label="문서 검색"></div>
+        <p class="nav-title">튜토리얼</p>
+        <ul class="nav-list">
+          <li data-search-item><a href="getting-started.html">시작하기</a></li>
+          <li data-search-item><a href="workspace.html">작업 공간 이해하기</a></li>
+          <li data-search-item><a href="create-project.html">프로젝트 만들기</a></li>
+          <li data-search-item><a href="ai-workflow.html">AI 생성 워크플로우</a></li>
+          <li data-search-item><a href="export-share.html">내보내기와 공유</a></li>
+        </ul>
+        <p class="nav-title">운영 문서</p>
+        <ul class="nav-list">
+          <li data-search-item><a aria-current="page" href="troubleshooting.html">문제 해결</a></li>
+          <li data-search-item><a href="faq.html">자주 묻는 질문</a></li>
+          <li data-search-item><a href="changelog.html">변경 이력</a></li>
+        </ul>
+      </aside>
+      <main class="content doc-layout">
+        <article>
+          <section class="hero">
+            <p class="eyebrow">Support</p>
+            <h1>문제 해결</h1>
+            <p class="lead">로그인, 생성 실패, 저장 실패, 내보내기 오류처럼 반복 문의가 예상되는 상황을 정리합니다.</p>
+          </section>
+          <h2 id="common">자주 발생하는 문제</h2>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>증상</th><th>확인할 내용</th><th>다음 조치</th></tr></thead>
+              <tbody>
+                <tr><td>로그인이 되지 않음</td><td>계정 권한, 초대 수락 여부, 브라우저 쿠키</td><td>관리자에게 계정 상태 확인 요청</td></tr>
+                <tr><td>생성이 실패함</td><td>프롬프트 길이, 파일 업로드 상태, 네트워크</td><td>옵션을 줄이고 재시도</td></tr>
+                <tr><td>저장이 되지 않음</td><td>자동 저장 상태, 권한, 프로젝트 잠금 여부</td><td>새로고침 전 현재 입력 내용 보관</td></tr>
+                <tr><td>내보내기가 실패함</td><td>파일 형식, 용량, 브라우저 다운로드 권한</td><td>형식을 바꾸거나 해상도 낮춰 재시도</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h2 id="report">문의 시 포함할 정보</h2>
+          <ul>
+            <li>문제가 발생한 시간</li>
+            <li>프로젝트명 또는 프로젝트 ID</li>
+            <li>오류 메시지 화면 캡처</li>
+            <li>재현 단계</li>
+            <li>사용 브라우저와 운영체제</li>
+          </ul>
+        </article>
+        <nav class="toc" aria-label="문서 목차">
+          <strong>이 문서</strong>
+          <a href="#common">자주 발생하는 문제</a>
+          <a href="#report">문의 시 포함할 정보</a>
+        </nav>
+      </main>
+    </div>
+    <script src="../assets/wiki.js"></script>
+  </body>
+</html>
+
